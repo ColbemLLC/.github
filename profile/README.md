@@ -11,10 +11,6 @@
 
 Colbe is a community-based platform for chatting, organizing, and building together. Create communities, manage roles, and run them your way.
 
-### Join us
-
-We're always looking for developers. If you know TypeScript and Next.js, reach out at [colbe.cc](https://colbe.cc).
-
 > [!CAUTION]
 > The only official places for Colbe are colbe.cc, its subdomains, and this organization's repositories. Anything else claiming to be us is not ours.
 
